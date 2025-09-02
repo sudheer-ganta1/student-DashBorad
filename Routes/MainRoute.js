@@ -8,5 +8,3 @@ route.put("/updateid/:id", controller.update);
 route.delete("/delte/:id", controller.delte);
 
 module.exports = route;
-
-// 68b476cf8d6ddfea2ffd1b81

@@ -1,0 +1,178 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f7f8fa;
+  padding: 0;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-top: 40px;
+  letter-spacing: 1px;
+}
+
+#studentForm {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  background: white;
+  padding: 24px 32px 18px;
+  box-shadow: 0 2px 10px rgba(44, 62, 80, 0.08);
+  border-radius: 10px;
+  max-width: 520px;
+  margin: 24px auto 18px;
+}
+
+#studentForm input {
+  border: 1px solid #cfd8dc;
+  background: #f5f7fa;
+  padding: 10px 14px;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border 0.2s;
+  outline: none;
+}
+#studentForm input:focus {
+  border: 1.5px solid #7baaf7;
+  background: #fff;
+}
+
+#studentForm button {
+  background: #477bee;
+  color: white;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.16s;
+  font-weight: 500;
+}
+#studentForm button:hover {
+  background: #375abb;
+}
+
+h3 {
+  text-align: center;
+  color: #34495e;
+  margin: 36px 0 16px 0;
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+
+#studentList {
+  max-width: 550px;
+  margin: 0 auto;
+  background: white;
+  box-shadow: 0 2px 10px rgba(44, 62, 80, 0.08);
+  border-radius: 10px;
+  padding: 5px 0 10px 0;
+}
+li {
+  display: flex;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px solid #ebeff2;
+  transition: background 0.2s;
+}
+li:last-child {
+  border-bottom: none;
+}
+li:hover {
+  background: #f1f7fd;
+}
+.student-info {
+  flex: 1;
+  font-size: 1rem;
+  color: #273142;
+  letter-spacing: 0.2px;
+}
+.action-btn {
+  margin-left: 10px;
+  padding: 5px 14px;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.96rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.16s, color 0.16s;
+}
+.action-btn:first-of-type {
+  background: #cde7ff;
+  color: #2260ae;
+}
+.action-btn:first-of-type:hover {
+  background: #8ec8fa;
+  color: #114485;
+}
+.action-btn:last-of-type {
+  background: #ffe0e1;
+  color: #d64545;
+}
+.action-btn:last-of-type:hover {
+  background: #ffbdbf;
+  color: #8c2222;
+}
+
+/* Modal Style */
+#editModal {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 320px;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(44, 62, 80, 0.15);
+  padding: 30px 32px 22px 32px;
+  z-index: 10;
+}
+#editModal input {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border: 1px solid #bfc9d1;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+#editModal button {
+  min-width: 80px;
+  margin-right: 10px;
+  margin-top: 10px;
+  padding: 7px 0;
+  border-radius: 5px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+#saveEdit {
+  background: #477bee;
+  color: white;
+}
+#saveEdit:hover {
+  background: #375abb;
+}
+#cancelEdit {
+  background: #f2f4f7;
+  color: #333;
+  border: 1px solid #dfe4ea;
+}
+#cancelEdit:hover {
+  background: #edebeb;
+}
+/* Modal overlay backdrop */
+#modalBackdrop {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(26, 37, 56, 0.25);
+  z-index: 9;
+}

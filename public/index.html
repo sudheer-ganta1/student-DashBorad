@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>Student Dashboard</h2>
+
+    <form id="studentForm">
+      <input type="text" id="name" placeholder="Name" required />
+      <input type="text" id="role" placeholder="Role" required />
+      <button type="submit">Add +</button>
+    </form>
+
+    <h3>All Students</h3>
+    <ul id="studentList"></ul>
+
+    <div id="modalBackdrop"></div>
+
+    <div id="editModal">
+      <input type="text" id="editName" placeholder="Name" required />
+      <input type="text" id="editRole" placeholder="Role" required />
+      <button id="saveEdit">Save</button>
+      <button id="cancelEdit">Cancel</button>
+    </div>
+
+    <script src="scrpit.js"></script>
+  </body>
+</html>
